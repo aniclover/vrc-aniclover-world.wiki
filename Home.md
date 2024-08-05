@@ -10,7 +10,13 @@ You can change the target camera position while the camera is moving. If you cha
 
 # Staff-only Buttons
 
+Only the users who have their usernames hardcoded into the world can use these buttons.
+
 * **Floor towards dance floor** teleports you into staff-only area near DJ booth
 * **Floor on DJ booth side** teleports you back to the dance floor
 * **Wall** teleports you up to the lighting controls
 * **Raise Floor** Way in the back, don't push this button, it will make the world instance unusable.
+
+# Media Player Control
+
+There is a tiny **o** on the back wall next to the DJ booth. Avatars in the staff area can open this and control the media URL for the world.
